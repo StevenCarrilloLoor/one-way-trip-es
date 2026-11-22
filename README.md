@@ -2,6 +2,8 @@
 
 Traducción de fans al español latinoamericano de **[One Way Trip](https://veiszstories.itch.io/onewaytrip)**, el mod de Veisz para Snoot Game. Todo el diálogo, la narración y las decisiones, de principio a fin y en los dos finales.
 
+![Reed saluda a Anon, con el diálogo en español](capturas/01-reed.jpg)
+
 > **Solo es el parche.** Aquí no hay ningún archivo del mod ni del juego: únicamente el archivo de traducción y sus instrucciones. El mod se descarga de la página de su autor.
 
 > **Aviso de contenido.** One Way Trip es una historia para adultos: drogas, lenguaje fuerte, terror y sustos. La traducción no suaviza nada.
@@ -15,15 +17,55 @@ Necesitas tener ya instalados:
 - Snoot Game Patch 14 «Munich Agreement» para Windows.
 - [One Way Trip 1.0](https://veiszstories.itch.io/onewaytrip), en la carpeta `game\mods\One Way Trip\`.
 
-Este parche no incluye el mod ni el juego.
-
 ## Instalación
 
-1. Cierra el juego.
-2. Descomprime el zip y copia la carpeta `One Way Trip` dentro de `game\mods\`. Windows preguntará si quieres combinar las carpetas: di que sí. No se reemplaza ningún archivo del mod.
-3. Abre el juego, pon el idioma en **Español** (menú `Language`) y entra en **Mods → One Way Trip**.
+**No se reemplaza ni se borra ningún archivo.** El parche solo añade una carpeta nueva, `es`, dentro de la carpeta del mod que ya tienes.
 
-Para quitarlo, borra la carpeta `game\mods\One Way Trip\es\` con el juego cerrado.
+1. Si todavía no tienes el mod, instálalo primero: descomprímelo dentro de `game\mods\`, de modo que exista `game\mods\One Way Trip\`.
+2. Cierra el juego.
+3. Descomprime `OneWayTrip-ES-1.0.zip`. Dentro hay una carpeta llamada `One Way Trip`.
+4. Copia esa carpeta `One Way Trip` dentro de `game\mods\`. Windows avisará de que ya existe una carpeta con ese nombre y preguntará si quieres combinarlas: di que sí. No preguntará por reemplazar archivos, porque no hay ninguno repetido.
+5. Abre el juego, pon el idioma en **Español** (menú `Language`) y entra en **Mods → One Way Trip**.
+
+Así debe quedar:
+
+```
+SnootGame-Patch14-MunichAgreement-win\
+└── game\
+    └── mods\
+        └── One Way Trip\              <- la carpeta del mod (ya la tenías)
+            ├── assets\
+            ├── script\
+            ├── OneWayTrip_script.rpy
+            ├── OneWayTrip_storyline.rpy
+            └── es\                    <- lo único que añade el parche
+                └── onewaytrip_es.rpy
+```
+
+Si prefieres hacerlo a mano, crea la carpeta `es` dentro de `game\mods\One Way Trip\` y mete ahí el archivo `onewaytrip_es.rpy`. Es lo mismo.
+
+La primera vez que abras el juego aparecerá solo un archivo `onewaytrip_es.rpyc` junto al anterior. Es normal: lo crea el juego.
+
+### Si sigue en inglés
+
+| Qué pasa | Qué hacer |
+|---|---|
+| El juego estaba abierto cuando copiaste el parche | Ciérralo y vuelve a abrirlo |
+| El juego no está en español | Menú `Language` → **Español** |
+| La carpeta quedó una dentro de otra (`One Way Trip\One Way Trip\es\`) | Sube la carpeta `es` un nivel, como en el esquema |
+| La carpeta del mod tiene otro nombre | Debe llamarse exactamente `One Way Trip` |
+
+### Para quitarlo
+
+Cierra el juego y borra la carpeta `game\mods\One Way Trip\es\`. El mod vuelve a verse en inglés y no cambia nada más.
+
+## Así se ve
+
+| | |
+|---|---|
+| ![La narración del principio, en español](capturas/02-narracion.jpg) | ![Reed hablando de pizza, en español](capturas/03-pizza.jpg) |
+
+Capturas del juego con el parche puesto, del principio de la historia para no destripar nada. El arte de los personajes es de Veisz y los fondos son de Snoot Game (Cavemanon, CC BY-SA 4.0).
 
 ## Qué está traducido
 
@@ -64,4 +106,4 @@ El mod y su texto original son de Veisz. Snoot Game comparte su contenido bajo C
 
 ---
 
-**English:** Unofficial Latin American Spanish fan translation patch for Veisz's *One Way Trip*, a Snoot Game mod. AI-made (Claude), reviewed and tested in-engine, not human-proofread. It adds a single translation file and does not include or modify the mod. All credit for the original work belongs to its authors.
+**English:** Unofficial Latin American Spanish fan translation patch for Veisz's *One Way Trip*, a Snoot Game mod. AI-made (Claude), reviewed and tested in-engine, not human-proofread. It adds a single translation file inside the mod folder and does not include, replace or modify any mod file. All credit for the original work belongs to its authors.
