@@ -23,8 +23,8 @@ Necesitas tener ya instalados:
 
 1. Si todavía no tienes el mod, instálalo primero: descomprímelo dentro de `game\mods\`, de modo que exista `game\mods\One Way Trip\`.
 2. Cierra el juego.
-3. Descomprime `OneWayTrip-ES-1.0.zip`. Dentro hay una carpeta llamada `One Way Trip`.
-4. Copia esa carpeta `One Way Trip` dentro de `game\mods\`. Windows avisará de que ya existe una carpeta con ese nombre y preguntará si quieres combinarlas: di que sí. No preguntará por reemplazar archivos, porque no hay ninguno repetido.
+3. Descomprime el zip del parche (`OneWayTrip-ES-1.1.zip`). Dentro hay una carpeta llamada `One Way Trip`.
+4. Copia esa carpeta `One Way Trip` dentro de `game\mods\`. Windows avisará de que ya existe una carpeta con ese nombre y preguntará si quieres combinarlas: di que sí. No preguntará por reemplazar archivos, porque no hay ninguno repetido. **Si ya tenías instalada una versión anterior de este parche**, sí preguntará: acepta reemplazar. Solo se reemplaza el archivo del propio parche (`es\onewaytrip_es.rpy`), nunca los del mod.
 5. Abre el juego, pon el idioma en **Español** (menú `Language`) y entra en **Mods → One Way Trip**.
 
 Así debe quedar:
@@ -88,9 +88,17 @@ No es una traducción automática frase por frase. Se trabajó así:
 
 - Se leyó el guion entero antes de traducir, para mantener la voz de cada personaje y las frases que vuelven a lo largo de la historia.
 - Dos revisiones independientes, también con IA, compararon cada línea con el original. Se aplicaron 47 correcciones.
+- Para la versión 1.1 se hizo una pasada de naturalidad: se reescribieron 80 líneas que eran fieles al inglés pero no sonaban a español hablado, sin cambiar lo que dicen.
 - Se recorrieron los dos finales dentro del juego real para comprobar que todo sale en español y que ningún texto se sale del cuadro.
 
 Lo que no tiene es una corrección completa hecha por una persona, así que puede quedar alguna frase rara o un matiz perdido. Si encuentras algo, [abre un aviso](../../issues) con la frase y se corrige.
+
+## Versiones
+
+| Versión | Qué cambió |
+|---|---|
+| 1.1 | Pasada de naturalidad: 80 líneas reescritas para que suenen a español hablado (calcos del inglés, giros que obligaban a releer) y una corrección de sentido. Ninguna decisión ni final cambia. |
+| 1.0 | Primera versión: todo el guion y los dos finales. |
 
 ## Créditos
 
@@ -106,4 +114,4 @@ El mod y su texto original son de Veisz. Snoot Game comparte su contenido bajo C
 
 ---
 
-**English:** Unofficial Latin American Spanish fan translation patch for Veisz's *One Way Trip*, a Snoot Game mod. AI-made (Claude), reviewed and tested in-engine, not human-proofread. It adds a single translation file inside the mod folder and does not include, replace or modify any mod file. All credit for the original work belongs to its authors.
+**English:** Unofficial Latin American Spanish fan translation patch for Veisz's *One Way Trip*, a Snoot Game mod. AI-made (Claude), reviewed, polished for natural Spanish and tested in-engine; not human-proofread. It adds a single translation file inside the mod folder and does not include, replace or modify any mod file. All credit for the original work belongs to its authors.

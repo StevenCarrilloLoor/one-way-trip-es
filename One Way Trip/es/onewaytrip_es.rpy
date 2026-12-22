@@ -1,5 +1,5 @@
 # One Way Trip - traduccion al espanol latinoamericano
-# Version del parche: 1.0 (2026-11-21)
+# Version del parche: 1.1 (2026-11-26)
 # Para: One Way Trip 1.0 sobre Snoot Game Patch 14 (Ren'Py 8.3.7.25031702)
 #
 # Capa de traduccion independiente: no modifica ningun archivo del mod ni del juego.
@@ -27,7 +27,7 @@ translate es Chapter1waytrip_476c4d72:
 # chapter1waytrip.rpy:19
 translate es Chapter1waytrip_fcd3f45d:
 
-    "Después de terminar ese infierno que fue mi paso por la Marina, logré recuperar mi viejo apartamento en Skin Row, y de algún modo es un agujero de mierda todavía peor que hace cuatro años."
+    "Después de terminar ese infierno que fue mi paso por la Marina, logré recuperar mi viejo apartamento en Skin Row, y, no sé cómo, es un agujero de mierda todavía peor que hace cuatro años."
 
 # chapter1waytrip.rpy:21
 translate es Chapter1waytrip_b0926a23:
@@ -37,7 +37,7 @@ translate es Chapter1waytrip_b0926a23:
 # chapter1waytrip.rpy:23
 translate es Chapter1waytrip_c64ea777:
 
-    "Los únicos claros son para mi computadora y un colchón de mierda."
+    "Solo hay espacio libre para mi computadora y un colchón de mierda."
 
 # chapter1waytrip.rpy:25
 translate es Chapter1waytrip_b5397ea0:
@@ -97,7 +97,7 @@ translate es Chapter1waytrip_f07d710b:
 # chapter1waytrip.rpy:47
 translate es Chapter1waytrip_7c1bbe2e:
 
-    "Dicho esto, la inevitable granada cegadora me agarra con la guardia baja."
+    "Por eso, la inevitable granada cegadora me agarra con la guardia baja."
 
 # chapter1waytrip.rpy:55
 translate es Chapter1waytrip_49dda456:
@@ -257,12 +257,12 @@ translate es Chapter1waytrip_6446097f:
 # chapter1waytrip.rpy:141
 translate es Chapter1waytrip_bb121b99:
 
-    "Alcanzo a piar mientras me suelta de su llave mortal."
+    "Alcanzo a decir con voz aguda cuando me suelta de su llave mortal."
 
 # chapter1waytrip.rpy:148
 translate es Chapter1waytrip_1ade2d3d:
 
-    "Nos quedamos parados en medio de la calle como un par de auténticos imbéciles, repasando los lugares comunes de la charla trivial."
+    "Nos quedamos parados en medio de la calle como un par de auténticos imbéciles, repasando los clichés de la charla de cortesía."
 
 # chapter1waytrip.rpy:150
 translate es Chapter1waytrip_b27a2712:
@@ -282,12 +282,12 @@ translate es Chapter1waytrip_45c6fa79:
 # chapter1waytrip.rpy:156
 translate es Chapter1waytrip_ebcd449c:
 
-    "Estoy tan fuera de práctica con esto que respondo en piloto automático."
+    "Estoy tan desacostumbrado a esto que respondo en piloto automático."
 
 # chapter1waytrip.rpy:159
 translate es Chapter1waytrip_0b1e56ee:
 
-    "Ni siquiera registro lo que digo. Mucho menos lo que dice él."
+    "Ni siquiera me entero de lo que digo. Mucho menos de lo que dice él."
 
 # chapter1waytrip.rpy:161
 translate es Chapter1waytrip_4484a391:
@@ -312,7 +312,7 @@ translate es Chapter1waytrip_bcb67d45:
 # chapter1waytrip.rpy:176
 translate es Chapter1waytrip_883dffbe:
 
-    Re "¡Tuvo que ser el destino que te encontrara! Tengo un producto muy bueno que te puede gustar. ¡Mejor que cualquier cosa que puedas probar en esta vida!"
+    Re "¡Encontrarte tuvo que ser cosa del destino! Tengo un producto muy bueno que te puede gustar. ¡Mejor que cualquier cosa que puedas probar en esta vida!"
 
 # chapter1waytrip.rpy:178
 translate es Chapter1waytrip_bc7e6217:
@@ -377,7 +377,7 @@ translate es Chapter1waytrip_16ace540:
 # chapter1waytrip.rpy:212
 translate es Chapter1waytrip_07943463:
 
-    "Parece que las viejas costumbres no mueren. Tanto aislamiento no me ha ayudado con eso de murmurar."
+    "Parece que hay costumbres que no se quitan. Tanto aislamiento no me ha ayudado con eso de murmurar."
 
 # chapter1waytrip.rpy:214
 translate es Chapter1waytrip_2461561d:
@@ -402,7 +402,7 @@ translate es Chapter1waytrip_ce842a2d:
 # chapter1waytrip.rpy:228
 translate es Chapter1waytrip_6903fc18:
 
-    "La seriedad le cae sobre los ojos y me atraviesa con la mirada. Me responde en un susurro áspero."
+    "Se le pone seria la mirada y me atraviesa con ella. Me responde en un susurro áspero."
 
 # chapter1waytrip.rpy:232
 translate es Chapter1waytrip_b0b48042:
@@ -437,7 +437,7 @@ translate es Chapter1waytrip_f1fb5d18:
 # chapter1waytrip.rpy:253
 translate es Chapter1waytrip_3bd9e106:
 
-    Re "¡Vamos, bro! Te lo estoy diciendo. ¡Esto es el destino! Como las estrellas alineándose sobre una olla de tréboles de cuatro hojas de oro."
+    Re "¡Vamos, bro! Te lo estoy diciendo. ¡Esto es el destino! Como las estrellas alineándose sobre una olla de tréboles dorados de cuatro hojas."
 
 # chapter1waytrip.rpy:255
 translate es Chapter1waytrip_0fd956ba:
@@ -492,12 +492,12 @@ translate es Chapter1waytrip_ce3799fd:
 # chapter1waytrip.rpy:288
 translate es Chapter1waytrip_a42ac9bc:
 
-    "Digo, mintiendo."
+    "Digo, y es mentira."
 
 # chapter1waytrip.rpy:292
 translate es Chapter1waytrip_63f752b7:
 
-    "El saurio, con el cerebro frito por las drogas, se me queda mirando un momento, como si viera a través de mi mentira evidente. Aun así, su sonrisa emocionada se va transformando poco a poco en un gesto solemne."
+    "El saurio, con el cerebro frito por las drogas, se me queda mirando un momento, como si notara mi mentira evidente. Aun así, su sonrisa emocionada se va transformando poco a poco en un gesto solemne."
 
 # chapter1waytrip.rpy:294
 translate es Chapter1waytrip_9e413802:
@@ -687,7 +687,7 @@ translate es Chapter1waytrip_2bfbf7e1:
 # chapter1waytrip.rpy:396
 translate es Chapter1waytrip_be510697:
 
-    "Pero Anon, ¿y si Reed ya es un drogadicto perdido y esto es él tratando de usarte?"
+    "Pero Anon, ¿y si Reed ya es un drogadicto perdido y solo está tratando de usarte?"
 
 # chapter1waytrip.rpy:398
 translate es Chapter1waytrip_cec8508e:
@@ -777,7 +777,7 @@ translate es Chapter1waytrip_f2cfab3a:
 # chapter1waytrip.rpy:432
 translate es Chapter1waytrip_3936d015:
 
-    "Paso por el ciclo de siempre de buscar la ropa menos sucia y apestosa, y salgo de mi apartamento."
+    "Repito el ciclo de siempre: busco la ropa menos sucia y apestosa, y salgo de mi apartamento."
 
 # chapter1waytrip.rpy:449
 translate es Chapter1waytrip_90874198:
@@ -787,7 +787,7 @@ translate es Chapter1waytrip_90874198:
 # chapter1waytrip.rpy:451
 translate es Chapter1waytrip_d812a8fe:
 
-    "Trae la misma ropa que la vez pasada y, aun así, de algún modo se ve todavía más desaliñado."
+    "Trae la misma ropa que la vez pasada y, aun así, no sé cómo, se ve todavía más desaliñado."
 
 # chapter1waytrip.rpy:455
 translate es Chapter1waytrip_3c19523e:
@@ -812,7 +812,7 @@ translate es Chapter1waytrip_d3014f1f:
 # chapter1waytrip.rpy:482
 translate es Chapter1waytrip_f48ff143:
 
-    "Acto seguido, el raptor me rodea el cuello con el brazo y me arrastra calle abajo. Una sonrisa suave se le va dibujando apenas en la cara."
+    "Luego, el raptor me rodea el cuello con el brazo y me arrastra calle abajo. Una sonrisa suave se le va dibujando apenas en la cara."
 
 # chapter1waytrip.rpy:484
 translate es Chapter1waytrip_47be2c06:
@@ -842,7 +842,7 @@ translate es Chapter1waytrip_28c46767:
 # chapter1waytrip.rpy:501
 translate es Chapter1waytrip_4fab5d39:
 
-    "El brazo en mi cuello me jala más cerca y Reed baja la voz hasta un susurro áspero."
+    "El brazo que me rodea el cuello me acerca más, y Reed baja la voz hasta un susurro áspero."
 
 # chapter1waytrip.rpy:505
 translate es Chapter1waytrip_aeb205a7:
@@ -887,7 +887,7 @@ translate es Chapter1waytrip_77a6fe0a:
 # chapter1waytrip.rpy:523
 translate es Chapter1waytrip_551bcae3:
 
-    "Pizza, alcohol, pudrirme frente a la computadora esperando a empezar todo de nuevo. Podría irme de mi apartamento por días y lo único que haría es mejorar sin mí."
+    "Pizza, alcohol, pudrirme frente a la computadora esperando a empezar todo de nuevo. Podría irme de mi apartamento por días y, sin mí, no haría más que mejorar."
 
 # chapter1waytrip.rpy:525
 translate es Chapter1waytrip_634334cf:
@@ -922,7 +922,7 @@ translate es Chapter1waytrip_e6fcb22b:
 # chapter1waytrip.rpy:543
 translate es Chapter1waytrip_34def95c:
 
-    "¿En serio, Reed? ¿Ese es tu lugar de pizza favorito?"
+    "¿En serio, Reed? ¿Esa es tu pizzería favorita?"
 
 # chapter1waytrip.rpy:545
 translate es Chapter1waytrip_a20cefa7_1:
@@ -987,7 +987,7 @@ translate es Chapter1waytrip_fc63c5e6:
 # chapter1waytrip.rpy:590
 translate es Chapter1waytrip_d46587f4:
 
-    "Así que cabe la posibilidad de que no sea ni de lejos tan malo como me lo imagino. Igual voy a seguir asumiendo que sí."
+    "Así que cabe la posibilidad de que no sea ni de lejos tan malo como me lo imagino. Igual voy a seguir suponiendo que sí."
 
 # chapter1waytrip.rpy:592
 translate es Chapter1waytrip_abdfd88c:
@@ -1017,12 +1017,12 @@ translate es Chapter1waytrip_3c10a8fc:
 # chapter1waytrip.rpy:609
 translate es Chapter1waytrip_be5cd496:
 
-    "En realidad no hablamos del pasado. Creo que en mi caso es por todas las malas decisiones que tomé en ese entonces y que prefiero no mirar."
+    "En realidad no hablamos del pasado. Creo que en mi caso es por todas las malas decisiones que tomé en ese entonces y que prefiero no recordar."
 
 # chapter1waytrip.rpy:611
 translate es Chapter1waytrip_4fb667b3:
 
-    "Y Reed, por su parte, apenas recuerda lo que hizo hace una semana. Mantener los temas en lo que pasa ahora me ha estado ayudando."
+    "Y Reed, por su parte, apenas recuerda lo que hizo hace una semana. Hablar solo de lo que pasa ahora me ha estado ayudando."
 
 # chapter1waytrip.rpy:613
 translate es Chapter1waytrip_7ba884b0:
@@ -1112,17 +1112,17 @@ translate es Chapter1waytrip_3c7c4ee1:
 # chapter1waytrip.rpy:671
 translate es Chapter1waytrip_a59d7579:
 
-    "Los dos abrimos nuestras bebidas y chocamos las latas en un brindis. Luego empezamos nuestra campaña para recuperar Outreach de manos del Coven."
+    "Los dos abrimos las latas y las chocamos en un brindis. Luego empezamos nuestra campaña para recuperar Outreach de manos del Coven."
 
 # chapter1waytrip.rpy:673
 translate es Chapter1waytrip_e1c9af19:
 
-    "Jugamos durante horas, aunque se sienten más bien como minutos."
+    "Jugamos durante horas, aunque parecen minutos."
 
 # chapter1waytrip.rpy:675
 translate es Chapter1waytrip_9b48a3a9:
 
-    "Atravesando oleadas de alienígenas, intentando recrear viejos atajos de nivel y fallando de la forma más ridícula, bajándonos bebidas azucaradas en vez de cerveza, para variar."
+    "Atravesamos oleadas de alienígenas, intentamos recrear viejos atajos de nivel, fallamos de la forma más ridícula y nos bajamos bebidas azucaradas en vez de cerveza, para variar."
 
 # chapter1waytrip.rpy:677
 translate es Chapter1waytrip_aa73a91c:
@@ -1157,12 +1157,12 @@ translate es Chapter1waytrip_b13cb7f7:
 # chapter1waytrip.rpy:691
 translate es Chapter1waytrip_d1af5842:
 
-    "Descargando una lluvia de rocas sobre las fuerzas enemigas."
+    "Descargo una lluvia de rocas sobre las fuerzas enemigas."
 
 # chapter1waytrip.rpy:693
 translate es Chapter1waytrip_62e17699:
 
-    "Estábamos a punto de ser arrollados cuando llega la cinemática final y entra la gran orquesta tocando el tema de Rock Ring."
+    "Estaban a punto de arrollarnos cuando llega la cinemática final y entra la gran orquesta tocando el tema de Rock Ring."
 
 # chapter1waytrip.rpy:700
 translate es Chapter1waytrip_8948ba58:
@@ -1177,7 +1177,7 @@ translate es Chapter1waytrip_3d708f54:
 # chapter1waytrip.rpy:707
 translate es Chapter1waytrip_d6c981bd:
 
-    "Asiento, de acuerdo."
+    "Asiento con la cabeza."
 
 # chapter1waytrip.rpy:709
 translate es Chapter1waytrip_9b63d38e:
@@ -1257,7 +1257,7 @@ translate es Chapter1waytrip_cbf04e88:
 # chapter1waytrip.rpy:747
 translate es Chapter1waytrip_1bb50be7:
 
-    "Pienso en nuestra última vez juntos en la playa cada maldita noche."
+    "Pienso en la última vez que estuvimos juntos en la playa cada maldita noche."
 
 # chapter1waytrip.rpy:749
 translate es Chapter1waytrip_6017614b:
@@ -1512,7 +1512,7 @@ translate es Chapter1waytrip_deaaec46:
 # chapter1waytrip.rpy:907
 translate es Chapter1waytrip_41e83618:
 
-    "Le hago un gesto escueto con la cabeza al saurio sobreexcitado. Con eso, Reed salta de la silla y se pone a dar brincos por mi cuarto como si se hubiera ganado la lotería o algo así."
+    "Le hago un gesto escueto con la cabeza al saurio sobreexcitado y, en el acto, Reed salta de la silla y se pone a dar brincos por mi cuarto como si se hubiera ganado la lotería o algo así."
 
 # chapter1waytrip.rpy:909
 translate es Chapter1waytrip_be553196:
@@ -1582,7 +1582,7 @@ translate es Chapter1waytrip_de97b9b0:
 # chapter1waytrip.rpy:941
 translate es Chapter1waytrip_5ee39341:
 
-    "En fin. Ya en el baile, hay que bailar, como dicen. Cierro mi puerta con llave y Reed y yo echamos a andar hacia su casa."
+    "En fin. Ya en el baile, hay que bailar, como dicen. Cierro la puerta con llave y Reed y yo echamos a andar hacia su casa."
 
 # chapter1waytrip.rpy:955
 translate es Chapter1waytrip_be53517d:
@@ -1672,7 +1672,7 @@ translate es Chapter1waytrip_ffe69571:
 # chapter1waytrip.rpy:1041
 translate es Chapter1waytrip_7511a9a8:
 
-    "Ya veo por qué tiene tantas medidas de seguridad. Este garaje fue desmantelado y reconstruido desde cero hasta convertirlo en el paraíso de un drogadicto."
+    "Ya veo por qué tiene tantas medidas de seguridad. A este garaje lo desmantelaron y lo reconstruyeron desde cero hasta convertirlo en el paraíso de un drogadicto."
 
 # chapter1waytrip.rpy:1043
 translate es Chapter1waytrip_b8117ad9:
@@ -1772,7 +1772,7 @@ translate es Chapter1waytrip_58ac72a8:
 # chapter1waytrip.rpy:1116
 translate es Chapter1waytrip_82c9930b:
 
-    "Remata su respuesta con una sonrisa burlona de lado a lado. Lo cual no hace nada por calmar mis preocupaciones."
+    "Remata su respuesta con una sonrisa burlona de lado a lado. Lo cual no me tranquiliza en lo más mínimo."
 
 # chapter1waytrip.rpy:1121
 translate es Chapter1waytrip_28b9a50a:
@@ -1822,7 +1822,7 @@ translate es Chapter1waytrip_db4558c5:
 # chapter1waytrip.rpy:1153
 translate es Chapter1waytrip_ca49d802:
 
-    "Tiro mi gorro sobre la mesita improvisada y me siento. Definitivamente se siente tal como se ve."
+    "Tiro el gorro sobre la mesita improvisada y me siento. Y sí, se siente exactamente como se ve."
 
 # chapter1waytrip.rpy:1160
 translate es Chapter1waytrip_a5848527:
@@ -1887,7 +1887,7 @@ translate es Chapter1waytrip_5123656b:
 # chapter1waytrip.rpy:1199
 translate es Chapter1waytrip_2456c618:
 
-    Re "Solo pasemos el rato. ¿Nos comemos esa pizza barata que viene en camino y hablamos otra vez de los buenos viejos tiempos?"
+    Re "Mejor pasemos el rato. ¿Nos comemos esa pizza barata que viene en camino y hablamos otra vez de los buenos viejos tiempos?"
 
 # chapter1waytrip.rpy:1205
 translate es Chapter1waytrip_cc67972e:
@@ -1927,7 +1927,7 @@ translate es Chapter1waytrip_bb0fe30d:
 # chapter1waytrip.rpy:1224
 translate es Chapter1waytrip_bb9a0aba:
 
-    "Sopesando los pros y los contras una vez más. Esa voz interior que me ruega que me vaya ha vuelto, pero la ignoro enseguida. Por una noche, quiero no pensar en nada."
+    "Otra vez sopeso los pros y los contras. Esa voz interior que me ruega que me vaya ha vuelto, pero la ignoro enseguida. Por una noche, no quiero pensar en nada."
 
 # chapter1waytrip.rpy:1226
 translate es Chapter1waytrip_7c4b9d5b:
@@ -2107,7 +2107,7 @@ translate es Chapter1waytrip_169d028a:
 # chapter1waytrip.rpy:1358
 translate es Chapter1waytrip_bfda94fb:
 
-    "¿De verdad todavía espera que me crea que le dedicó algún pensamiento científico a esto? Da igual."
+    "¿De verdad todavía espera que me crea que pensó esto con algún criterio científico? Da igual."
 
 # chapter1waytrip.rpy:1360
 translate es Chapter1waytrip_18649b8a:
@@ -2127,7 +2127,7 @@ translate es Chapter1waytrip_667235a6:
 # chapter1waytrip.rpy:1368
 translate es Chapter1waytrip_7997868d:
 
-    "El raptor arquea la ceja y me lanza la mirada más desconcertante."
+    "El raptor arquea la ceja y me lanza una mirada de lo más desconcertante."
 
 # chapter1waytrip.rpy:1372
 translate es Chapter1waytrip_ffdd97d9:
@@ -2212,7 +2212,7 @@ translate es Chapter1waytrip_3b718bc4:
 # chapter1waytrip.rpy:1435
 translate es Chapter1waytrip_615f257a:
 
-    "Los brazos se le retuercen y se le quiebran sin dejar de arrastrarse por el suelo. Su cuerpo se ha deformado por completo en algo horroroso."
+    "Los brazos se le retuercen y se le quiebran sin dejar de arrastrarse por el suelo. Su cuerpo se ha deformado por completo hasta volverse algo horroroso."
 
 # chapter1waytrip.rpy:1467
 translate es Chapter1waytrip_095fc06c:
@@ -2367,12 +2367,12 @@ translate es Chapter1waytrip_e1a2ac4d:
 # chapter1waytrip.rpy:1598
 translate es Chapter1waytrip_d4ff1386:
 
-    "Fragmentos de cristal de la realidad giran a mi alrededor y se vuelven un caleidoscopio de reflejos deformes, cada uno de ellos yo mismo, gritando de agonía."
+    "Fragmentos de cristal de la realidad giran a mi alrededor y se vuelven un caleidoscopio de reflejos deformes; en cada uno estoy yo, gritando de agonía."
 
 # chapter1waytrip.rpy:1600
 translate es Chapter1waytrip_842523b4:
 
-    "Sus palabras, todas revueltas y encimadas unas sobre otras. Entiendo cada palabra y, a la vez, no comprendo ni una sola."
+    "Sus palabras, todas revueltas y amontonadas unas sobre otras. Entiendo cada palabra y, a la vez, no comprendo ni una sola."
 
 # chapter1waytrip.rpy:1602
 translate es Chapter1waytrip_e601209e:
@@ -2417,12 +2417,12 @@ translate es Chapter1waytrip_378421c1:
 # chapter1waytrip.rpy:1629
 translate es Chapter1waytrip_bfafea46:
 
-    "No importa cuánto corra, nunca llego a la pared. Parecen horas antes de que mi cuerpo por fin empiece a rendirse."
+    "No importa cuánto corra, nunca llego a la pared. Pasan lo que parecen horas hasta que mi cuerpo por fin empieza a rendirse."
 
 # chapter1waytrip.rpy:1631
 translate es Chapter1waytrip_236f3794:
 
-    "Mi carrera se degrada a un trote, luego a una caminata, luego a arrastrar los pies por el suelo."
+    "Mi carrera se reduce a un trote, luego a una caminata, luego a arrastrar los pies por el suelo."
 
 # chapter1waytrip.rpy:1638
 translate es Chapter1waytrip_898f5f6f:
@@ -2537,7 +2537,7 @@ translate es Chapter1waytrip_5bd378de:
 # chapter1waytrip.rpy:1721
 translate es Chapter1waytrip_6be832e4:
 
-    "Reed. ¿Qué demonios? ¿De verdad me vino a tirar al bosque? Sabía que solo me estaba viendo la cara. ¡Maldita sea! “Todo va a salir bien, amigo. Confía en mí, amigo. Pedimos pizza y pasamos el rato.”."
+    "Reed. ¿Qué demonios? ¿De verdad me vino a tirar al bosque? Sabía que solo me estaba tomando el pelo. ¡Maldita sea! “Todo va a salir bien, amigo. Confía en mí, amigo. Pedimos pizza y pasamos el rato.”."
 
 # chapter1waytrip.rpy:1725
 translate es Chapter1waytrip_47e15083:
@@ -2647,7 +2647,7 @@ translate es Chapter1waytrip_3df73966:
 # chapter1waytrip.rpy:1805
 translate es Chapter1waytrip_05ccc0ff:
 
-    "Y tal como esperaba, el imbécil en estampida atraviesa el bosque a toda prisa y sigue de largo con su persecución. Carajo, Anon. Eso sí que fue pensar bien."
+    "Y tal como esperaba, el imbécil en estampida atraviesa el bosque a toda prisa y sigue de largo con su persecución. Carajo, Anon. Eso sí que estuvo bien pensado."
 
 # chapter1waytrip.rpy:1816
 translate es Chapter1waytrip_4361bcca:
@@ -2672,7 +2672,7 @@ translate es Chapter1waytrip_a178199e:
 # chapter1waytrip.rpy:1828
 translate es Chapter1waytrip_c047236f:
 
-    "Espera, ¿son reales? ¿Son personas? ¿Yo siquiera estoy aquí de verdad? ¿Tal vez ya me volví loco?"
+    "Espera, ¿son reales? ¿Son personas? ¿Siquiera estoy aquí de verdad? ¿Tal vez ya me volví loco?"
 
 # chapter1waytrip.rpy:1835
 translate es Chapter1waytrip_5482dd36:
@@ -2822,7 +2822,7 @@ translate es Chapter1waytrip_fa6730a4:
 # chapter1waytrip.rpy:2007
 translate es Chapter1waytrip_704b2f8b:
 
-    "Parece que mi escape de hace rato fue solo temporal. Sus ojos se clavan en mí y de él estalla un grito atronador."
+    "Parece que mi escape de hace rato fue solo temporal. Me clava los ojos y suelta un grito atronador."
 
 # chapter1waytrip.rpy:2013
 translate es Chapter1waytrip_b5599813:
@@ -2832,7 +2832,7 @@ translate es Chapter1waytrip_b5599813:
 # chapter1waytrip.rpy:2017
 translate es Chapter1waytrip_4f8ece89:
 
-    "Las otras dos bestias dejan de pelear en respuesta y enseguida obedecen."
+    "Al oírlo, las otras dos bestias dejan de pelear y enseguida obedecen."
 
 # chapter1waytrip.rpy:2019
 translate es Chapter1waytrip_2c272f8d:
@@ -2842,7 +2842,7 @@ translate es Chapter1waytrip_2c272f8d:
 # chapter1waytrip.rpy:2021
 translate es Chapter1waytrip_d3ddac96:
 
-    "Mis ojos saltan de uno a otro de mis captores, preguntándome quién dará el primer mordisco. Se me están acabando las salidas."
+    "Miro rápido de un captor a otro, preguntándome quién dará el primer mordisco. Se me están acabando las salidas."
 
 # chapter1waytrip.rpy:2023
 translate es Chapter1waytrip_e2bf0ee1:
@@ -2882,7 +2882,7 @@ translate es Chapter1waytrip_be090ae4:
 # chapter1waytrip.rpy:2058
 translate es Chapter1waytrip_bff0279d:
 
-    "Abro los ojos otra vez, pero no a la oscuridad, sino a una mala luz fluorescente. Esta vez, al mirar alrededor, veo cosas que me despiertan más nostalgia."
+    "Abro los ojos otra vez, pero no hay oscuridad, sino una mala luz fluorescente. Esta vez, al mirar alrededor, veo cosas que me despiertan más nostalgia."
 
 # chapter1waytrip.rpy:2060
 translate es Chapter1waytrip_b5869d88:
@@ -2917,7 +2917,7 @@ translate es Chapter1waytrip_3ef01884:
 # chapter1waytrip.rpy:2087
 translate es Chapter1waytrip_e6a2ae1b:
 
-    "Lo cual, a su vez, me altera todavía más. Me sonríe con una sonrisa blanca y brillante mientras su mano me aprieta más el hombro. Me va a comer. Me va a COMER. ¡Lo sé!"
+    "Lo cual, a su vez, me altera todavía más. Me dedica una sonrisa blanca y brillante mientras me aprieta más el hombro. Me va a comer. Me va a COMER. ¡Lo sé!"
 
 # chapter1waytrip.rpy:2093
 translate es Chapter1waytrip_4fd73d47:
@@ -2937,12 +2937,12 @@ translate es Chapter1waytrip_229699d2:
 # chapter1waytrip.rpy:2106
 translate es Chapter1waytrip_59c6ff7b:
 
-    A "¡Eso te ganas! ¡Nadie se hace pasar por mí más que yo!"
+    A "¡Te lo ganaste! ¡Nadie se hace pasar por mí más que yo!"
 
 # chapter1waytrip.rpy:2108
 translate es Chapter1waytrip_ae092a46:
 
-    "Le grito desafiante a esta criatura imitadora. Tras un grito de guerra victorioso, logro calmar la respiración y trato de sacudirme de la mano los pedacitos de lente roto. Carajo, de lo que sea que estuviera hecho eso, me dejó los nudillos bien cortados."
+    "Le grito desafiante a esta criatura imitadora. Tras un grito de guerra victorioso, logro calmar la respiración y trato de sacudirme de la mano los pedacitos de lente roto. Carajo, no sé de qué estaba hecho eso, pero me dejó los nudillos bien cortados."
 
 # chapter1waytrip.rpy:2114
 translate es Chapter1waytrip_ab7b84c7:
@@ -2982,7 +2982,7 @@ translate es Chapter1waytrip_54cff94d:
 # chapter1waytrip.rpy:2158
 translate es Chapter1waytrip_5170f00d:
 
-    "El crujido de varias costillas me retumba por todo el cuerpo. Me tira al piso y me deja boqueando por aire. Estoy en el suelo, resollando con violencia, cuando veo una figura que viene rápido hacia mí."
+    "El crujido de varias costillas me retumba por todo el cuerpo. Me tira al piso y me deja luchando por respirar. Estoy en el suelo, resollando con violencia, cuando veo una figura que viene rápido hacia mí."
 
 # chapter1waytrip.rpy:2166
 translate es Chapter1waytrip_0ae5b934:
@@ -2997,12 +2997,12 @@ translate es Chapter1waytrip_6bd9c52d:
 # chapter1waytrip.rpy:2174
 translate es Chapter1waytrip_39455344:
 
-    "Por suerte, el instinto toma el control una vez más y salgo disparado hacia las puertas. Menos una carrera y más un cojeo trabajoso."
+    "Por suerte, el instinto toma el control una vez más y salgo disparado hacia las puertas. No tanto una carrera como un cojeo trabajoso."
 
 # chapter1waytrip.rpy:2188
 translate es Chapter1waytrip_5107e816:
 
-    "Me cuesta mantener la respiración. Entre la persecución y las costillas rotas."
+    "Me cuesta respirar. Entre la persecución y las costillas rotas."
 
 # chapter1waytrip.rpy:2190
 translate es Chapter1waytrip_ea8f1c9b:
@@ -3187,7 +3187,7 @@ translate es Chapter1waytrip_03f0ccf2:
 # chapter1waytrip.rpy:2353
 translate es Chapter1waytrip_7f1ee0da:
 
-    "Nos sentamos y abrimos la primera de nuestras cervezas."
+    "Nos sentamos y abrimos las primeras cervezas."
 
 # chapter1waytrip.rpy:2355
 translate es Chapter1waytrip_7a3e7e49:
@@ -3212,7 +3212,7 @@ translate es Chapter1waytrip_f2f3fefb:
 # chapter1waytrip.rpy:2373
 translate es Chapter1waytrip_11297bb3:
 
-    "Empiezo a golpear la ventana con los puños. Astillas de vidrio se me clavan en las manos, pero no me detengo. Sigo aporreándola. No sé bien por qué, pero ya no puedo solo mirar."
+    "Empiezo a golpear la ventana con los puños. Astillas de vidrio se me clavan en las manos, pero no me detengo. Sigo aporreándola. No sé bien por qué, pero ya no puedo limitarme a mirar."
 
 # chapter1waytrip.rpy:2375
 translate es Chapter1waytrip_cccf785d:
@@ -3272,7 +3272,7 @@ translate es Chapter1waytrip_ae3d07eb:
 # chapter1waytrip.rpy:2416
 translate es Chapter1waytrip_b2806789:
 
-    "Mis ojos vuelven a acostumbrarse poco a poco a la oscuridad."
+    "La vista se me vuelve a acostumbrar poco a poco a la oscuridad."
 
 # chapter1waytrip.rpy:2418
 translate es Chapter1waytrip_71eb6824:
@@ -3342,7 +3342,7 @@ translate es Chapter1waytrip_f4bb23b9:
 # chapter1waytrip.rpy:2457
 translate es Chapter1waytrip_86366b94:
 
-    "Ahora que tengo un momento, este cuarto está más limpio que en la mañana."
+    "Ahora que tengo un momento para fijarme, este cuarto está más limpio que en la mañana."
 
 # chapter1waytrip.rpy:2461
 translate es Chapter1waytrip_aaecc7bd:
@@ -3377,7 +3377,7 @@ translate es Chapter1waytrip_3c23326f:
 # chapter1waytrip.rpy:2482
 translate es Chapter1waytrip_0568d5c0:
 
-    "El corte de mi mano ya no está. Tampoco la sangre que me empapaba."
+    "El corte de la mano ya no está. Tampoco la sangre que me empapaba."
 
 # chapter1waytrip.rpy:2486
 translate es Chapter1waytrip_0b716a4f_2:
@@ -3472,7 +3472,7 @@ translate es Chapter1waytrip_eccaca74:
 # chapter1waytrip.rpy:2537
 translate es Chapter1waytrip_3b2e4c7b:
 
-    "¿Qué hace ella aquí? ¿Por qué estoy yo aquí, en este momento? Todo esto se siente mal."
+    "¿Qué hace ella aquí? ¿Por qué estoy yo aquí, en este momento? Siento que nada de esto cuadra."
 
 # chapter1waytrip.rpy:2545
 translate es Chapter1waytrip_513c36df:
@@ -3497,7 +3497,7 @@ translate es Chapter1waytrip_bcd228d1:
 # chapter1waytrip.rpy:2557
 translate es Chapter1waytrip_3d610b61:
 
-    "Fang empieza a arrastrar los pies rumbo al colchón. Ni siquiera mira al frente. Me ignora e intenta seguir derecho."
+    "Fang empieza a arrastrar los pies rumbo al colchón. Ni siquiera mira al frente. Me ignora e intenta pasar a través de mí."
 
 # chapter1waytrip.rpy:2559
 translate es Chapter1waytrip_06634a50:
@@ -3507,7 +3507,7 @@ translate es Chapter1waytrip_06634a50:
 # chapter1waytrip.rpy:2561
 translate es Chapter1waytrip_1bcddcfc:
 
-    "A centímetros de mi cara, y aun así sus ojos se niegan a encontrarse con los míos. Están clavados en la cama, detrás de mí."
+    "A centímetros de mi cara, y aun así se niega a mirarme a los ojos. Los tiene clavados en la cama, detrás de mí."
 
 # chapter1waytrip.rpy:2563
 translate es Chapter1waytrip_f1b85ade:
@@ -3517,7 +3517,7 @@ translate es Chapter1waytrip_f1b85ade:
 # chapter1waytrip.rpy:2565
 translate es Chapter1waytrip_aa1f6f97:
 
-    "Hay un momento en que parece que va a ponerse a llorar, pero logra tragárselo y habla."
+    "Por un momento parece que va a ponerse a llorar, pero logra tragárselo y habla."
 
 # chapter1waytrip.rpy:2569
 translate es Chapter1waytrip_1d2bb7b5:
@@ -3602,12 +3602,12 @@ translate es Ending_1_586c0114:
 # chapter1waytrip.rpy:2625
 translate es Ending_1_f4c15303:
 
-    "Suelta un quejidito de resistencia callada y le da a mi brazo unos tirones lastimeros antes de murmurarme."
+    "Suelta un quejidito de protesta callada y me da unos tirones lastimeros del brazo antes de hablarme en un murmullo."
 
 # chapter1waytrip.rpy:2627
 translate es Ending_1_f8610154:
 
-    F "Anon, por favor. No quiero hacer esto. Solo necesito acostarme. Tú juega tu juego y déjame olvidar esta noche."
+    F "Anon, por favor. No quiero hacer esto. Solo necesito acostarme. Tú sigue con tu juego y déjame olvidar esta noche."
 
 # chapter1waytrip.rpy:2631
 translate es Ending_1_622b3e86:
@@ -3647,7 +3647,7 @@ translate es Ending_1_181afb99:
 # chapter1waytrip.rpy:2645
 translate es Ending_1_d8820814:
 
-    "Mi cerebro podría ser lodo caliente dentro de mi cabeza ahora mismo, pero no puedo dejar pasar esta oportunidad si existe aunque sea la más mínima posibilidad de que esto esté pasando."
+    "Puede que ahora mismo tenga el cerebro hecho lodo caliente, pero no puedo dejar pasar esta oportunidad si existe aunque sea la más mínima posibilidad de que esto esté pasando."
 
 # chapter1waytrip.rpy:2647
 translate es Ending_1_938f2c5c:
@@ -3702,7 +3702,7 @@ translate es Ending_1_e601053b:
 # chapter1waytrip.rpy:2670
 translate es Ending_1_d9b7b0cc:
 
-    "Al final deja de intentar decir algo y me rodea con sus brazos. Enseguida la siguen sus alas, que nos cobijan a los dos en nuestro propio capullito de plumas."
+    "Al final deja de intentar decir algo y también me rodea con los brazos. Enseguida hacen lo mismo sus alas, que nos cobijan a los dos en nuestro propio capullito de plumas."
 
 # chapter1waytrip.rpy:2672
 translate es Ending_1_043ea1d1:
@@ -3752,7 +3752,7 @@ translate es Ending_1_f2ef9185:
 # chapter1waytrip.rpy:2710
 translate es Ending_1_c268c520:
 
-    "Me separo un poco y tomo su cara entre mis manos. Miro al fondo de esos ojos de fuego que tiene."
+    "Me separo un poco y le tomo la cara entre las manos. Miro al fondo de esos ojos de fuego que tiene."
 
 # chapter1waytrip.rpy:2712
 translate es Ending_1_a64081d9:
@@ -4167,7 +4167,7 @@ translate es Ending_1_ced8bc7e:
 # chapter1waytrip.rpy:2918
 translate es Ending_1_1b790cb0:
 
-    "Los nervios no paran."
+    "Los nervios no se me calman."
 
 # chapter1waytrip.rpy:2920
 translate es Ending_1_9dcf1aba:
@@ -4387,7 +4387,7 @@ translate es Ending_2_51d5ed84:
 # chapter1waytrip.rpy:3056
 translate es Ending_2_c80763a4:
 
-    "Solo quiero que esto termine. Solo en este vacío, con el torbellino de errores pasados dando vueltas a mi alrededor. Caigo de rodillas mientras recuerdos buenos y malos destellan caóticamente ante mí."
+    "Solo quiero que esto termine. Estoy solo en este vacío, con el torbellino de errores pasados dando vueltas a mi alrededor. Caigo de rodillas mientras recuerdos buenos y malos destellan caóticamente ante mí."
 
 # chapter1waytrip.rpy:3058
 translate es Ending_2_6d2a93f8:
@@ -4397,7 +4397,7 @@ translate es Ending_2_6d2a93f8:
 # chapter1waytrip.rpy:3060
 translate es Ending_2_0efcc406:
 
-    "El ciclo regresa."
+    "El ciclo vuelve a empezar."
 
 # chapter1waytrip.rpy:3062
 translate es Ending_2_edee68b5:
@@ -4432,7 +4432,7 @@ translate es Ending_2_976b7aef:
 # chapter1waytrip.rpy:3074
 translate es Ending_2_492dc66c:
 
-    "Mientras sigue, no quiero nada más que ponerle pausa. Déjenme conservar la ilusión de que esto pudo haberse detenido en su punto más alto."
+    "A medida que avanza, lo único que quiero es ponerle pausa. Déjenme conservar la ilusión de que esto pudo haberse detenido en su punto más alto."
 
 # chapter1waytrip.rpy:3076
 translate es Ending_2_a5cb9375:
@@ -4487,7 +4487,7 @@ translate es Ending_2_3137ca65:
 # chapter1waytrip.rpy:3098
 translate es Ending_2_303ec6e2:
 
-    "La idea por fin se me asienta."
+    "Por fin asimilo la idea."
 
 # chapter1waytrip.rpy:3101
 translate es Ending_2_6d5d0d09:
@@ -4557,7 +4557,7 @@ translate es Ending_2_f800f627:
 # chapter1waytrip.rpy:3140
 translate es Ending_2_9f4bc12c:
 
-    "Garantizo que el “buen samaritano” de color rosa hace mucho que se fue."
+    "Apuesto a que el “buen samaritano” de color rosa hace mucho que se fue."
 
 # chapter1waytrip.rpy:3142
 translate es Ending_2_e2c1b14b:
@@ -4582,7 +4582,7 @@ translate es Ending_2_19754655:
 # chapter1waytrip.rpy:3151
 translate es Ending_2_2eb0dc7f:
 
-    "Me pone la mano en el hombro y me dice lo afortunado que soy. Me trago el veneno de una respuesta y le dejo tener su momento."
+    "Me pone la mano en el hombro y me dice lo afortunado que soy. Me trago una respuesta venenosa y dejo que tenga su momento."
 
 # chapter1waytrip.rpy:3153
 translate es Ending_2_1d6a50e0:
@@ -4597,7 +4597,7 @@ translate es Ending_2_cb93af21:
 # chapter1waytrip.rpy:3157
 translate es Ending_2_a7d71b06:
 
-    "Todo este día ha sido un descarrilamiento monumental. Y todo porque quise sentir algo que no fuera “conforme”."
+    "Todo este día ha sido un desastre monumental. Y todo porque quise sentir algo que no fuera “conforme”."
 
 # chapter1waytrip.rpy:3159
 translate es Ending_2_e82da0c3:
@@ -4612,7 +4612,7 @@ translate es Ending_2_eb7b0ef7:
 # chapter1waytrip.rpy:3163
 translate es Ending_2_8d5f1c83:
 
-    "Menos posibilidades de toparme con amigos perdidos."
+    "Menos posibilidades de toparme con viejos amigos."
 
 # chapter1waytrip.rpy:3165
 translate es Ending_2_056c7f7d:
