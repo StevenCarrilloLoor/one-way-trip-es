@@ -24,8 +24,11 @@ Necesitas tener ya instalados:
 1. Si todavía no tienes el mod, instálalo primero: descomprímelo dentro de `game\mods\`, de modo que exista `game\mods\One Way Trip\`.
 2. Cierra el juego.
 3. Descomprime el zip del parche (`OneWayTrip-ES-1.1.zip`). Dentro hay una carpeta llamada `One Way Trip`.
-4. Copia esa carpeta `One Way Trip` dentro de `game\mods\`. Windows avisará de que ya existe una carpeta con ese nombre y preguntará si quieres combinarlas: di que sí. No preguntará por reemplazar archivos, porque no hay ninguno repetido. **Si ya tenías instalada una versión anterior de este parche**, sí preguntará: acepta reemplazar. Solo se reemplaza el archivo del propio parche (`es\onewaytrip_es.rpy`), nunca los del mod.
-5. Abre el juego, pon el idioma en **Español** (menú `Language`) y entra en **Mods → One Way Trip**.
+4. Copia esa carpeta `One Way Trip` dentro de `game\mods\`. Como ya existe una carpeta con ese nombre, las dos se combinan: si Windows pregunta si quieres combinarlas, di que sí. No te pedirá reemplazar archivos, porque no hay ninguno repetido. **Si ya tenías instalada una versión anterior de este parche**, sí preguntará si reemplazar: acepta. Solo se reemplaza el archivo del propio parche (`es\onewaytrip_es.rpy`), nunca los del mod.
+5. Abre el juego. En el menú principal entra en **Options** (en español, **Opciones**) y, en el recuadro **Language** (**Lenguaje**), elige **Español**.
+6. Vuelve al menú principal y entra en **Extras** → **Mods** → **One Way Trip**. La primera vez sale un aviso en inglés de que instalar mods es peligroso (*Installing mods is dangerous…*): es del juego, no del parche; acéptalo.
+
+**Cómo saber que funcionó:** desde la primera línea del mod, la narración sale en español.
 
 Así debe quedar:
 
@@ -46,14 +49,16 @@ Si prefieres hacerlo a mano, crea la carpeta `es` dentro de `game\mods\One Way T
 
 La primera vez que abras el juego aparecerá solo un archivo `onewaytrip_es.rpyc` junto al anterior. Es normal: lo crea el juego.
 
-### Si sigue en inglés
+### Si algo no va
 
 | Qué pasa | Qué hacer |
 |---|---|
-| El juego estaba abierto cuando copiaste el parche | Ciérralo y vuelve a abrirlo |
-| El juego no está en español | Menú `Language` → **Español** |
+| Sigue en inglés y el juego estaba abierto cuando copiaste el parche | Ciérralo y vuelve a abrirlo |
+| Sigue en inglés y el juego no está en español | **Options** (Opciones) → recuadro **Language** (Lenguaje) → **Español** |
+| No encuentras el menú de mods | Está dentro de **Extras**, en el menú principal |
+| Al abrir el juego sale una pantalla de error | Cierra el juego, quita el parche (ver «Para quitarlo») y [abre un aviso](../../issues) con una captura del error |
 | La carpeta quedó una dentro de otra (`One Way Trip\One Way Trip\es\`) | Sube la carpeta `es` un nivel, como en el esquema |
-| La carpeta del mod tiene otro nombre | Debe llamarse exactamente `One Way Trip` |
+| Sigue en inglés y la carpeta del mod tiene otro nombre | Debe llamarse exactamente `One Way Trip` |
 
 ### Para quitarlo
 
